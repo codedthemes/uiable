@@ -542,14 +542,8 @@ export const NAV_BLOCKS: NavSection[] = [
         breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
       },
       {
-        title: "Error 404",
-        slug: "error-404",
-        badge: { label: "New" },
-        breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
-      },
-      {
-        title: "Error 500",
-        slug: "error-500",
+        title: "Error",
+        slug: "error",
         badge: { label: "New" },
         breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
       },
@@ -586,6 +580,18 @@ export const NAV_BLOCKS: NavSection[] = [
       {
         title: "Navbar",
         slug: "navbar",
+        badge: { label: "New" },
+        breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
+      },
+      {
+        title: "Clientele",
+        slug: "clientele",
+        badge: { label: "New" },
+        breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
+      },
+      {
+        title: "Timelines",
+        slug: "timelines",
         badge: { label: "New" },
         breakpoints: { xl: 1, lg: 1, md: 1, sm: 1, xs: 1 },
       },

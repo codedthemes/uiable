@@ -26,6 +26,51 @@ interface ChangelogRelease {
 
 export const CHANGELOG_DATA: ChangelogRelease[] = [
   {
+    version: "1.12.0",
+    date: "December 19, 2026",
+    anchor: "v1-12-0",
+    categories: [
+      {
+        title: "New Blocks",
+        items: [
+          {
+            text: "Clientele",
+            links: [
+              { label: "Clientele 12", url: "/preview/clientele/clientele-12" },
+            ],
+            previewUrl: "/blocks/clientele",
+          },
+          {
+            text: "Content",
+            links: [
+              { label: "Content 55", url: "/preview/content/content-55" },
+            ],
+            previewUrl: "/blocks/content",
+          },
+          {
+            text: "Call To Action",
+            links: [{ label: "CTA 47", url: "/preview/cta/cta-47" }],
+            previewUrl: "/blocks/cta",
+          },
+          {
+            text: "Process",
+            links: [
+              { label: "Process 35", url: "/preview/process/process-35" },
+            ],
+            previewUrl: "/blocks/process",
+          },
+          {
+            text: "Timelines",
+            links: [
+              { label: "Timelines 11", url: "/preview/timelines/timelines-11" },
+            ],
+            previewUrl: "/blocks/timelines",
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: "1.11.0",
     date: "September 30, 2026",
     anchor: "v1-11-0",
@@ -156,20 +201,12 @@ export const CHANGELOG_DATA: ChangelogRelease[] = [
             previewUrl: "/blocks/e-commerce",
           },
           {
-            text: "Error 404",
+            text: "Error",
             links: [
-              { label: "Error 404 1", url: "/preview/error-404/error404-1" },
-              { label: "Error 404 2", url: "/preview/error-404/error404-2" },
+              { label: "Error 1", url: "/preview/error/error-1" },
+              { label: "Error 2", url: "/preview/error/error-2" },
             ],
-            previewUrl: "/blocks/error-404",
-          },
-          {
-            text: "Error 500",
-            links: [
-              { label: "Error 500 1", url: "/preview/error-500/error500-1" },
-              { label: "Error 500 2", url: "/preview/error-500/error500-2" },
-            ],
-            previewUrl: "/blocks/error-500",
+            previewUrl: "/blocks/error",
           },
           {
             text: "FAQ",

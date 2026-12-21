@@ -675,6 +675,21 @@
       "dependencies": ["framer-motion", "lucide-react"]
     },
     {
+      "name": "block-clientele-12",
+      "type": "registry:block",
+      "title": "Clientele 12",
+      "description": "Clientele 12 variant for block.",
+      "files": [
+        {
+          "path": "clientele/clientele-12/clientele-12.tsx",
+          "type": "registry:component",
+          "target": "@components/uiable/blocks/clientele/clientele-12/clientele-12.tsx"
+        }
+      ],
+      "categories": ["clientele"],
+      "dependencies": ["framer-motion"]
+    },
+    {
       "name": "block-code-verification-4",
       "type": "registry:block",
       "title": "Code Verification 4",
@@ -1131,6 +1146,21 @@
       "dependencies": ["framer-motion", "lucide-react"]
     },
     {
+      "name": "block-content-55",
+      "type": "registry:block",
+      "title": "Content 55",
+      "description": "Content 55 variant for block.",
+      "files": [
+        {
+          "path": "content/content-55/content-55.tsx",
+          "type": "registry:component",
+          "target": "@components/uiable/blocks/content/content-55/content-55.tsx"
+        }
+      ],
+      "categories": ["content"],
+      "dependencies": ["framer-motion", "lucide-react"]
+    },
+    {
       "name": "block-cta-1",
       "type": "registry:block",
       "title": "Cta 1",
@@ -1249,6 +1279,27 @@
       ],
       "categories": ["cta"],
       "registryDependencies": ["@uiable/button", "@uiable/input"]
+    },
+    {
+      "name": "block-cta-47",
+      "type": "registry:block",
+      "title": "Cta 47",
+      "description": "Cta 47 variant for block.",
+      "files": [
+        {
+          "path": "cta/cta-47/cta-47.tsx",
+          "type": "registry:component",
+          "target": "@components/uiable/blocks/cta/cta-47/cta-47.tsx"
+        },
+        {
+          "path": "../../animation/wayline-animation.tsx",
+          "type": "registry:component",
+          "target": "@components/animation/wayline-animation.tsx"
+        }
+      ],
+      "categories": ["cta"],
+      "registryDependencies": ["@uiable/button"],
+      "dependencies": ["cn", "lucide-react"]
     },
     {
       "name": "block-e-commerce-2",
@@ -1408,76 +1459,36 @@
       "dependencies": ["cn", "lucide-react"]
     },
     {
-      "name": "block-error404-1",
+      "name": "block-error-1",
       "type": "registry:block",
-      "title": "Error404 1",
-      "description": "Error404 1 variant for block.",
-      "badge": {
-        "label": "New"
-      },
+      "title": "Error 1",
+      "description": "Error 1 variant for block.",
       "files": [
         {
-          "path": "error-404/error404-1/error404-1.tsx",
+          "path": "error/error-1/error-1.tsx",
           "type": "registry:component",
-          "target": "@components/uiable/blocks/error-404/error404-1/error404-1.tsx"
+          "target": "@components/uiable/blocks/error/error-1/error-1.tsx"
         }
       ],
-      "categories": ["error-404"],
-      "registryDependencies": ["@uiable/button"]
+      "categories": ["error"],
+      "registryDependencies": ["@uiable/button"],
+      "dependencies": ["cn"]
     },
     {
-      "name": "block-error404-2",
+      "name": "block-error-2",
       "type": "registry:block",
-      "title": "Error404 2",
-      "description": "Error404 2 variant for block.",
-      "badge": {
-        "label": "New"
-      },
+      "title": "Error 2",
+      "description": "Error 2 variant for block.",
       "files": [
         {
-          "path": "error-404/error404-2/error404-2.tsx",
+          "path": "error/error-2/error-2.tsx",
           "type": "registry:component",
-          "target": "@components/uiable/blocks/error-404/error404-2/error404-2.tsx"
+          "target": "@components/uiable/blocks/error/error-2/error-2.tsx"
         }
       ],
-      "categories": ["error-404"],
-      "registryDependencies": ["@uiable/button"]
-    },
-    {
-      "name": "block-error500-1",
-      "type": "registry:block",
-      "title": "Error500 1",
-      "description": "Error500 1 variant for block.",
-      "badge": {
-        "label": "New"
-      },
-      "files": [
-        {
-          "path": "error-500/error500-1/error500-1.tsx",
-          "type": "registry:component",
-          "target": "@components/uiable/blocks/error-500/error500-1/error500-1.tsx"
-        }
-      ],
-      "categories": ["error-500"],
-      "registryDependencies": ["@uiable/button"]
-    },
-    {
-      "name": "block-error500-2",
-      "type": "registry:block",
-      "title": "Error500 2",
-      "description": "Error500 2 variant for block.",
-      "badge": {
-        "label": "New"
-      },
-      "files": [
-        {
-          "path": "error-500/error500-2/error500-2.tsx",
-          "type": "registry:component",
-          "target": "@components/uiable/blocks/error-500/error500-2/error500-2.tsx"
-        }
-      ],
-      "categories": ["error-500"],
-      "registryDependencies": ["@uiable/button"]
+      "categories": ["error"],
+      "registryDependencies": ["@uiable/button"],
+      "dependencies": ["cn"]
     },
     {
       "name": "block-faq-1",
@@ -2743,6 +2754,26 @@
       "dependencies": ["lucide-react"]
     },
     {
+      "name": "block-process-35",
+      "type": "registry:block",
+      "title": "Process 35",
+      "description": "Process 35 variant for block.",
+      "files": [
+        {
+          "path": "process/process-35/process-35.tsx",
+          "type": "registry:component",
+          "target": "@components/uiable/blocks/process/process-35/process-35.tsx"
+        },
+        {
+          "path": "../../animation/wayline-animation.tsx",
+          "type": "registry:component",
+          "target": "@components/animation/wayline-animation.tsx"
+        }
+      ],
+      "categories": ["process"],
+      "dependencies": ["cn"]
+    },
+    {
       "name": "block-reset-password-1",
       "type": "registry:block",
       "title": "Reset Password 1",
@@ -3229,6 +3260,21 @@
       "categories": ["landing"],
       "registryDependencies": ["@uiable/avatar"],
       "dependencies": ["cn", "framer-motion"]
+    },
+    {
+      "name": "block-timelines-11",
+      "type": "registry:block",
+      "title": "Timelines 11",
+      "description": "Timelines 11 variant for block.",
+      "files": [
+        {
+          "path": "timelines/timelines-11/timelines-11.tsx",
+          "type": "registry:component",
+          "target": "@components/uiable/blocks/timelines/timelines-11/timelines-11.tsx"
+        }
+      ],
+      "categories": ["timelines"],
+      "dependencies": ["framer-motion"]
     },
     {
       "name": "block-under-construction-1",
