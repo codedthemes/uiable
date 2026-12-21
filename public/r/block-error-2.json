@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "block-error-2",
+  "title": "Error 2",
+  "description": "Error 2 variant for block.",
+  "dependencies": ["cn"],
+  "registryDependencies": ["@uiable/button"],
+  "files": [
+    {
+      "path": "src/components/uiable/blocks/error/error-2/error-2.tsx",
+      "content": "// shadcn\nimport { Button } from \"@/components/ui/button\"\n\n// third-party\nimport { cn } from \"cn\"\n\n// types\ninterface Error2Props {\n  image?: string\n  imageAlt?: string\n  title?: string\n  description?: string\n  actionLabel?: string\n  actionHref?: string\n  className?: string\n}\n\n//  ------------------------------ | ERROR 2 | ------------------------------  //\n\nexport default function Error2({\n  image = \"https://cdn.uiable.com/block/img-error-500.svg\",\n  imageAlt = \"500 Internal Server Error Illustration\",\n  title = \"Internal Server Error\",\n  description = \"Server error 500. We are fixing the problem. Please try again at a later stage.\",\n  actionLabel = \"Back to Home\",\n  actionHref,\n  className,\n}: Error2Props) {\n  return (\n    <section\n      className={cn(\n        \"flex h-[700px] min-h-[100vh] flex-col items-center justify-center gap-6 px-4 py-16 text-center\",\n        className\n      )}\n    >\n      <div className=\"mb-8\">\n        <img\n          src={image}\n          alt={imageAlt}\n          className=\"h-auto max-w-full select-none\"\n        />\n      </div>\n      <div className=\"flex flex-col gap-2\">\n        <h1>{title}</h1>\n        <p className=\"text-muted-foreground\">{description}</p>\n      </div>\n      <div>\n        {actionHref ? (\n          <Button nativeButton={false} render={<a href={actionHref} />}>\n            {actionLabel}\n          </Button>\n        ) : (\n          <Button>{actionLabel}</Button>\n        )}\n      </div>\n    </section>\n  )\n}\n",
+      "type": "registry:component",
+      "target": "@components/uiable/blocks/error/error-2/error-2.tsx"
+    }
+  ],
+  "categories": ["error"],
+  "type": "registry:block"
+}

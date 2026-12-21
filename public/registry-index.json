@@ -4,8 +4,8 @@
   "baseUrl": "https://uiable.com",
   "generatedFrom": "registry.json",
   "counts": {
-    "total": 959,
-    "blocks": 164,
+    "total": 962,
+    "blocks": 167,
     "primitives": 72,
     "components": 723
   },
@@ -32,6 +32,7 @@
     "check-mail",
     "checkbox",
     "circular-progress",
+    "clientele",
     "code-verification",
     "collapsible",
     "combobox",
@@ -50,8 +51,7 @@
     "dropdown-menu",
     "e-commerce",
     "empty",
-    "error-404",
-    "error-500",
+    "error",
     "faq",
     "feature",
     "field",
@@ -114,6 +114,7 @@
     "text-marquee",
     "textarea",
     "timeline",
+    "timelines",
     "toggle",
     "toggle-group",
     "tooltip",
@@ -3683,6 +3684,30 @@
       "previewUrl": "https://uiable.com/preview/block-check-mail-2"
     },
     {
+      "name": "block-clientele-12",
+      "kind": "block",
+      "type": "registry:block",
+      "title": "Clientele 12",
+      "description": "Clientele 12 variant for block.",
+      "categories": [
+        "clientele"
+      ],
+      "dependencies": [
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        "@components/uiable/blocks/clientele/clientele-12/clientele-12.tsx"
+      ],
+      "keywords": [
+        "clientele",
+        "block"
+      ],
+      "addCommand": "npx shadcn@latest add @uiable/block-clientele-12",
+      "url": "https://uiable.com/r/block-clientele-12.json",
+      "previewUrl": "https://uiable.com/preview/block-clientele-12"
+    },
+    {
       "name": "block-code-verification-4",
       "kind": "block",
       "type": "registry:block",
@@ -4461,6 +4486,31 @@
       "previewUrl": "https://uiable.com/preview/block-content-16"
     },
     {
+      "name": "block-content-55",
+      "kind": "block",
+      "type": "registry:block",
+      "title": "Content 55",
+      "description": "Content 55 variant for block.",
+      "categories": [
+        "content"
+      ],
+      "dependencies": [
+        "framer-motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        "@components/uiable/blocks/content/content-55/content-55.tsx"
+      ],
+      "keywords": [
+        "content",
+        "block"
+      ],
+      "addCommand": "npx shadcn@latest add @uiable/block-content-55",
+      "url": "https://uiable.com/r/block-content-55.json",
+      "previewUrl": "https://uiable.com/preview/block-content-55"
+    },
+    {
       "name": "block-cta-1",
       "kind": "block",
       "type": "registry:block",
@@ -4640,6 +4690,34 @@
       "addCommand": "npx shadcn@latest add @uiable/block-cta-14",
       "url": "https://uiable.com/r/block-cta-14.json",
       "previewUrl": "https://uiable.com/preview/block-cta-14"
+    },
+    {
+      "name": "block-cta-47",
+      "kind": "block",
+      "type": "registry:block",
+      "title": "Cta 47",
+      "description": "Cta 47 variant for block.",
+      "categories": [
+        "cta"
+      ],
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@uiable/button"
+      ],
+      "files": [
+        "@components/uiable/blocks/cta/cta-47/cta-47.tsx",
+        "@components/animation/wayline-animation.tsx"
+      ],
+      "keywords": [
+        "cta",
+        "block"
+      ],
+      "addCommand": "npx shadcn@latest add @uiable/block-cta-47",
+      "url": "https://uiable.com/r/block-cta-47.json",
+      "previewUrl": "https://uiable.com/preview/block-cta-47"
     },
     {
       "name": "block-e-commerce-2",
@@ -4871,108 +4949,56 @@
       "previewUrl": "https://uiable.com/preview/block-e-commerce-21"
     },
     {
-      "name": "block-error404-1",
+      "name": "block-error-1",
       "kind": "block",
       "type": "registry:block",
-      "title": "Error404 1",
-      "description": "Error404 1 variant for block.",
+      "title": "Error 1",
+      "description": "Error 1 variant for block.",
       "categories": [
-        "error-404"
+        "error"
       ],
-      "dependencies": [],
+      "dependencies": [
+        "cn"
+      ],
       "registryDependencies": [
         "@uiable/button"
       ],
       "files": [
-        "@components/uiable/blocks/error-404/error404-1/error404-1.tsx"
+        "@components/uiable/blocks/error/error-1/error-1.tsx"
       ],
       "keywords": [
-        "error404",
-        "block",
         "error",
-        "404"
+        "block"
       ],
-      "addCommand": "npx shadcn@latest add @uiable/block-error404-1",
-      "url": "https://uiable.com/r/block-error404-1.json",
-      "previewUrl": "https://uiable.com/preview/block-error404-1"
+      "addCommand": "npx shadcn@latest add @uiable/block-error-1",
+      "url": "https://uiable.com/r/block-error-1.json",
+      "previewUrl": "https://uiable.com/preview/block-error-1"
     },
     {
-      "name": "block-error404-2",
+      "name": "block-error-2",
       "kind": "block",
       "type": "registry:block",
-      "title": "Error404 2",
-      "description": "Error404 2 variant for block.",
+      "title": "Error 2",
+      "description": "Error 2 variant for block.",
       "categories": [
-        "error-404"
+        "error"
       ],
-      "dependencies": [],
+      "dependencies": [
+        "cn"
+      ],
       "registryDependencies": [
         "@uiable/button"
       ],
       "files": [
-        "@components/uiable/blocks/error-404/error404-2/error404-2.tsx"
+        "@components/uiable/blocks/error/error-2/error-2.tsx"
       ],
       "keywords": [
-        "error404",
-        "block",
         "error",
-        "404"
+        "block"
       ],
-      "addCommand": "npx shadcn@latest add @uiable/block-error404-2",
-      "url": "https://uiable.com/r/block-error404-2.json",
-      "previewUrl": "https://uiable.com/preview/block-error404-2"
-    },
-    {
-      "name": "block-error500-1",
-      "kind": "block",
-      "type": "registry:block",
-      "title": "Error500 1",
-      "description": "Error500 1 variant for block.",
-      "categories": [
-        "error-500"
-      ],
-      "dependencies": [],
-      "registryDependencies": [
-        "@uiable/button"
-      ],
-      "files": [
-        "@components/uiable/blocks/error-500/error500-1/error500-1.tsx"
-      ],
-      "keywords": [
-        "error500",
-        "block",
-        "error",
-        "500"
-      ],
-      "addCommand": "npx shadcn@latest add @uiable/block-error500-1",
-      "url": "https://uiable.com/r/block-error500-1.json",
-      "previewUrl": "https://uiable.com/preview/block-error500-1"
-    },
-    {
-      "name": "block-error500-2",
-      "kind": "block",
-      "type": "registry:block",
-      "title": "Error500 2",
-      "description": "Error500 2 variant for block.",
-      "categories": [
-        "error-500"
-      ],
-      "dependencies": [],
-      "registryDependencies": [
-        "@uiable/button"
-      ],
-      "files": [
-        "@components/uiable/blocks/error-500/error500-2/error500-2.tsx"
-      ],
-      "keywords": [
-        "error500",
-        "block",
-        "error",
-        "500"
-      ],
-      "addCommand": "npx shadcn@latest add @uiable/block-error500-2",
-      "url": "https://uiable.com/r/block-error500-2.json",
-      "previewUrl": "https://uiable.com/preview/block-error500-2"
+      "addCommand": "npx shadcn@latest add @uiable/block-error-2",
+      "url": "https://uiable.com/r/block-error-2.json",
+      "previewUrl": "https://uiable.com/preview/block-error-2"
     },
     {
       "name": "block-faq",
@@ -7012,6 +7038,31 @@
       "previewUrl": "https://uiable.com/preview/block-process-9"
     },
     {
+      "name": "block-process-35",
+      "kind": "block",
+      "type": "registry:block",
+      "title": "Process 35",
+      "description": "Process 35 variant for block.",
+      "categories": [
+        "process"
+      ],
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        "@components/uiable/blocks/process/process-35/process-35.tsx",
+        "@components/animation/wayline-animation.tsx"
+      ],
+      "keywords": [
+        "process",
+        "block"
+      ],
+      "addCommand": "npx shadcn@latest add @uiable/block-process-35",
+      "url": "https://uiable.com/r/block-process-35.json",
+      "previewUrl": "https://uiable.com/preview/block-process-35"
+    },
+    {
       "name": "block-reset-password-1",
       "kind": "block",
       "type": "registry:block",
@@ -7728,6 +7779,30 @@
       "addCommand": "npx shadcn@latest add @uiable/block-testimonials",
       "url": "https://uiable.com/r/block-testimonials.json",
       "previewUrl": "https://uiable.com/preview/block-testimonials"
+    },
+    {
+      "name": "block-timelines-11",
+      "kind": "block",
+      "type": "registry:block",
+      "title": "Timelines 11",
+      "description": "Timelines 11 variant for block.",
+      "categories": [
+        "timelines"
+      ],
+      "dependencies": [
+        "framer-motion"
+      ],
+      "registryDependencies": [],
+      "files": [
+        "@components/uiable/blocks/timelines/timelines-11/timelines-11.tsx"
+      ],
+      "keywords": [
+        "timelines",
+        "block"
+      ],
+      "addCommand": "npx shadcn@latest add @uiable/block-timelines-11",
+      "url": "https://uiable.com/r/block-timelines-11.json",
+      "previewUrl": "https://uiable.com/preview/block-timelines-11"
     },
     {
       "name": "block-under-construction-1",

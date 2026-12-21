@@ -105,7 +105,7 @@ export default function Hero() {
           <PingDot />
           <span className="flex items-center gap-2">
             <span className="text-muted-foreground">
-              New Release September 30, 2026
+              New Release December 19, 2026
             </span>
             <ChangelogLink />
           </span>

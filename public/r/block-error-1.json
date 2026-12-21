@@ -1,0 +1,18 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "block-error-1",
+  "title": "Error 1",
+  "description": "Error 1 variant for block.",
+  "dependencies": ["cn"],
+  "registryDependencies": ["@uiable/button"],
+  "files": [
+    {
+      "path": "src/components/uiable/blocks/error/error-1/error-1.tsx",
+      "content": "// shadcn\nimport { Button } from \"@/components/ui/button\"\n\n// third-party\nimport { cn } from \"cn\"\n\n// types\ninterface Error1Props {\n  code?: string\n  title?: string\n  description?: string\n  actionLabel?: string\n  actionHref?: string\n  className?: string\n}\n\n//  ------------------------------ | ERROR 1 | ------------------------------  //\n\nexport default function Error1({\n  code = \"500\",\n  title = \"Internal Server Error\",\n  description = \"Server error 500. We are fixing the problem. Please try again at a later stage.\",\n  actionLabel = \"Back to Home\",\n  actionHref,\n  className,\n}: Error1Props) {\n  return (\n    <section\n      className={cn(\n        \"flex h-[400px] min-h-[100vh] flex-col items-center justify-center gap-6 px-4 py-16 text-center\",\n        className\n      )}\n    >\n      <h1 className=\"text-7xl tracking-tight text-primary sm:text-8xl md:text-8xl\">\n        {code}\n      </h1>\n      <div className=\"flex max-w-md flex-col gap-2\">\n        <h2 className=\"text-2xl font-bold tracking-tight text-foreground sm:text-3xl\">\n          {title}\n        </h2>\n        <p className=\"text-sm text-muted-foreground sm:text-base\">\n          {description}\n        </p>\n      </div>\n      <div>\n        {actionHref ? (\n          <Button nativeButton={false} render={<a href={actionHref} />}>\n            {actionLabel}\n          </Button>\n        ) : (\n          <Button>{actionLabel}</Button>\n        )}\n      </div>\n    </section>\n  )\n}\n",
+      "type": "registry:component",
+      "target": "@components/uiable/blocks/error/error-1/error-1.tsx"
+    }
+  ],
+  "categories": ["error"],
+  "type": "registry:block"
+}

@@ -2,6 +2,7 @@
 import { bentoInfo } from "./bento"
 import { chartsInfo } from "./charts"
 import { checkMailInfo } from "./check-mail"
+import { clienteleInfo } from "./clientele"
 import { codeVerificationInfo } from "./code-verification"
 import { comingSoonInfo } from "./coming-soon"
 import { componentLayoutInfo } from "./component-layout"
@@ -11,8 +12,7 @@ import { ctaInfo } from "./cta"
 import { dashboardLayoutInfo } from "./dashboard-layout"
 import { docLayoutInfo } from "./doc-layout"
 import { eCommerceInfo } from "./e-commerce"
-import { error404Info } from "./error-404"
-import { error500Info } from "./error-500"
+import { errorInfo } from "./error"
 import { faqInfo } from "./faq"
 import { featureInfo } from "./feature"
 import { footerInfo } from "./footer"
@@ -35,6 +35,7 @@ import { statisticsInfo } from "./statistics"
 import { tablesInfo } from "./tables"
 import { teamInfo } from "./team"
 import { testimonialInfo } from "./testimonial"
+import { timelinesInfo } from "./timelines"
 import { underConstructionInfo } from "./under-construction"
 import { widgetsInfo } from "./widgets"
 
@@ -45,6 +46,7 @@ export const blockCategoryInfoMap: Record<string, CategoryInfo> = {
   bento: bentoInfo,
   charts: chartsInfo,
   "check-mail": checkMailInfo,
+  clientele: clienteleInfo,
   "code-verification": codeVerificationInfo,
   "coming-soon": comingSoonInfo,
   "component-layout": componentLayoutInfo,
@@ -54,8 +56,7 @@ export const blockCategoryInfoMap: Record<string, CategoryInfo> = {
   "dashboard-layout": dashboardLayoutInfo,
   "doc-layout": docLayoutInfo,
   "e-commerce": eCommerceInfo,
-  "error-404": error404Info,
-  "error-500": error500Info,
+  error: errorInfo,
   faq: faqInfo,
   feature: featureInfo,
   footer: footerInfo,
@@ -78,6 +79,7 @@ export const blockCategoryInfoMap: Record<string, CategoryInfo> = {
   tables: tablesInfo,
   team: teamInfo,
   testimonial: testimonialInfo,
+  timelines: timelinesInfo,
   "under-construction": underConstructionInfo,
   widgets: widgetsInfo,
 }
